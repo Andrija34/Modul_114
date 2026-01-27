@@ -1,0 +1,113 @@
+## Heute behandelt
+
+### PGP / OpenPGP / GnuPG / gpg4win
+Grundlagen von OpenPGP zur Verschlüsselung und Signierung von Daten.  
+GnuPG ist die Implementierung, **gpg4win** das Windows-Paket.
+
+---
+
+### Kleopatra (aus gpg4win)
+- Schlüsselverwaltung (Key-Manager)
+- Dateien verschlüsseln
+- Dateien signieren
+
+---
+
+### Schlüsselpaare nach OpenPGP und S/MIME
+Erstellung und Verwaltung von Public-/Private-Key-Paaren für beide Standards.
+
+---
+
+### Dateien mit Kleopatra verschlüsseln / signieren
+Praktische Anwendung der Theorie:
+- Nur verschlüsseln
+- Nur signieren
+- Beides kombinieren
+
+---
+
+## E-Mail – Theorie
+
+### Protokolle
+- **SMTP:** Senden von E-Mails
+- **POP3:** E-Mails vom Server herunterladen
+- **IMAP:** E-Mails auf dem Server verwalten
+
+### Zugangsdaten für E-Mail
+- Benutzername und Passwort
+- Ein- und Ausgangsserver
+- Portnummern
+
+### Thunderbird
+Open-Source-E-Mail-Client als Alternative zu Outlook.
+
+---
+
+### Schlüssel einpflegen und verwenden
+- Schlüssel erzeugen
+- In den Client integrieren
+- E-Mails verschlüsseln und/oder signieren
+
+---
+
+## Ankündigung LB3 – 20.01.2026 „Kryptografie“
+
+**Hilfsmittel:**
+- Taschenrechner
+- 1× A4-Zusammenfassung
+
+**Teil 1:** Papierprüfung  
+**Teil 2:** Praktische Prüfung mit eigenem Notebook und funktionsfähigem gpg4win/Kleopatra
+
+---
+
+## Lernziele
+
+### Symmetrische Verfahren
+- ROT (Caesar)
+- Vigenère
+- XOR
+- AES (nur qualitativ)
+
+### Asymmetrische Verfahren
+- RSA
+- Diffie-Hellman (Schlüsseltausch)
+
+### Kryptoanalyse
+- Histogramm
+- Brute-Force
+
+### Vergleich SYM vs. ASYM
+- Schlüsselanzahl
+- Sicherer Schlüsseltausch
+- Verarbeitungszeit
+
+*(Mathematische Details werden nicht geprüft)*
+
+### Hybride Verfahren
+Kombination aus RSA (Schlüsseltausch) und AES (Datenverschlüsselung)
+
+### Digitale Signatur und Hashwerte
+
+### PKI, X.509, Web of Trust
+- Zertifikate
+- Zertifizierungsstellen
+- Validierungsarten
+- S/MIME vs. OpenPGP
+
+### HTTP vs. HTTPS
+- TLS
+- Zertifikatsüberprüfung im Browser
+
+### Praktische Anwendung
+- Umgang mit gpg4win / Kleopatra
+
+**Nicht prüfungsrelevant:**
+- SSH
+- E-Mail-Verschlüsselung in Thunderbird
+
+
+
+
+
+
