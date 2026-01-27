@@ -1,0 +1,62 @@
+## Unterrichtsinhalte
+
+### Daten komprimieren (Repetition Huffman)
+Wiederholung des Huffman-Verfahrens zur verlustlosen Komprimierung:
+- Häufige Zeichen → kurze Codes
+- Seltene Zeichen → lange Codes
+
+---
+
+## Fortsetzung: Weitere Komprimierungsverfahren
+
+### RLC / RLE (Run Length Coding / Encoding)
+Wiederholte Zeichen werden durch Anzahl + Zeichen ersetzt.  
+Beispiel: `AAAAA` → `5A`
+
+### LZW (Lempel-Ziv-Welch)
+Arbeitet mit einem wachsenden Wörterbuch von Zeichenfolgen, die durch kurze Codes ersetzt werden.
+
+### BWT (Burrows-Wheeler-Transformation)
+Ordnet Zeichen so um, dass gleiche Zeichenblöcke entstehen → bessere Komprimierbarkeit.
+
+### ZIP-Archiv (Zon Interleave Protocol)
+Kombiniert mehrere Komprimierungsverfahren (z. B. LZW, Huffman) für hohe Effizienz.
+
+---
+
+## Ankündigung Prüfung Nr. 1 – 2. Dezember 2025
+
+**Themen:**  
+- Daten codieren  
+- Daten komprimieren  
+
+**Rahmenbedingungen:**
+- Papierprüfung
+- Fragen dürfen vor der Prüfung gestellt werden
+- Erlaubt: Schultaschenrechner und **1 A4-Zusammenfassung**
+
+---
+
+## Lernziele
+
+- Bit / Byte / Massvorsätze (SI- und IEC-Präfixe)
+- Zahlensysteme BIN, DEZ, HEX (Umrechnungen in alle Richtungen)
+- Anzahl möglicher Binärkombinationen berechnen
+- Ganzzahlen signed / unsigned
+  - Positive in negative Zahlen umwandeln (2er-Komplement)
+  - Datentypen und Wertebereiche
+  - Fliesskommazahlen
+- Binär addieren und Data Overflow
+- Speicherberechnung mit Adressbus und Datenbus
+- Serielle und parallele Datenübertragung, Taktsignal
+- Alphanumerische Codes:
+  - ASCII, ANSI-ASCII, ISO 8859-x
+  - Unicode, UTF-8, UTF-16
+  - LE-BOM und BE-BOM
+  - Byte Order
+- Verstehen und Anwenden von:
+  - Huffman
+  - RLC/RLE
+  - LZW
+  - BWT
+- Effizienz von ZIP verstehen
