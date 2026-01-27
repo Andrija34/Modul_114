@@ -1,0 +1,70 @@
+## Heute behandelt
+
+### Grundlagen
+
+**SI- und IEC-Massvorsätze**  
+Unterschied zwischen z. B. kB (1000 Byte) und KiB (1024 Byte). Wichtig für Speicherangaben und Datenmengen.
+
+**Bit und Byte**  
+- Bit = kleinste Informationseinheit (0 oder 1)  
+- 8 Bit = 1 Byte  
+Grundlage für alle Datendarstellungen.
+
+**Parallele vs. serielle Datenübertragung**  
+- Parallel: mehrere Bits gleichzeitig über mehrere Leitungen  
+- Seriell: Bits nacheinander über eine Leitung  
+Heute fast alles seriell (USB, Netzwerk), da weniger störanfällig.
+
+**Data-Clock / Taktsignal**  
+Ein Taktsignal gibt vor, wann ein Bit gelesen wird. Sender und Empfänger müssen synchron sein.
+
+---
+
+### Zahlensysteme
+
+**BIN / DEZ / HEX**  
+Darstellung von Zahlen in:
+- Binär (Basis 2)
+- Dezimal (Basis 10)
+- Hexadezimal (Basis 16)
+
+**Binär addieren**  
+Addition mit Übertrag (Carry), z. B. 1 + 1 = 10.
+
+**Data Overflow**  
+Wenn ein Zahlenbereich überschritten wird (z. B. bei zu wenig Bits), „kippt“ der Wert zurück auf 0.
+
+---
+
+### Binäre Zahlendarstellung
+
+**Negative Binärzahlen – 2er-Komplement**  
+Methode, um negative Zahlen im Binärsystem darzustellen. Wird von Computern verwendet.
+
+**Fliesskommazahlenformat**  
+Darstellung von Kommazahlen (z. B. 3.14) mit Vorzeichen, Exponent und Mantisse.
+
+**Datentypen und Wertebereich**  
+Je nach Anzahl Bits (z. B. 8, 16, 32 Bit) kann ein Datentyp nur bestimmte Werte speichern.
+
+---
+
+### Speicher & Dateisystem
+
+**Dateisystem / Clustergrösse / Dateigrösse**  
+Dateien werden in Blöcken (Cluster) gespeichert. Kleine Dateien können trotzdem einen ganzen Cluster belegen → Speicherverlust.
+
+---
+
+### Zeichencodierungen
+
+**ASCII / ANSI / ISO 8859-x**  
+Ältere Zeichensätze für Buchstaben und Sonderzeichen.
+
+**Unicode**  
+Weltweiter Standard für alle Schriftzeichen.
+
+**UTF-8 / UTF-16**  
+Speicherformate von Unicode-Zeichen. UTF-8 ist heute am verbreitetsten.
+
+---
