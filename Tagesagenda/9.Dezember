@@ -1,0 +1,92 @@
+## Heute behandelt
+---
+
+### Bilder komprimieren (Intraframe)
+Komprimierung **innerhalb eines einzelnen Bildes**:
+- Auflösung reduzieren
+- Farbtiefe reduzieren
+- Informationen entfernen, die das Auge kaum wahrnimmt
+
+**Subsampling**  
+Reduktion der Farbinformation (z. B. bei YCbCr), da das Auge Helligkeit stärker wahrnimmt als Farbe.
+
+**JPG-Komprimierung mit DCT**  
+- Bild wird in 8×8-Blöcke unterteilt
+- Diskrete Kosinustransformation (DCT)
+- Führt bei starker Komprimierung zu **Blockartefakten**
+
+---
+
+### Bildsequenz komprimieren (Interframe)
+Komprimierung **zwischen mehreren Bildern** eines Videos:
+- Es werden nur Änderungen (Differenzbilder) gespeichert
+- Verwendung von **GOP-Sequenzen** (Group Of Pictures)
+
+---
+
+### Analog-Digital-Wandlung
+Umwandlung von analogen Signalen (z. B. Ton, Bild) in digitale Werte durch Abtastung (Sampling).
+
+---
+
+### Audiosamples
+Qualität abhängig von:
+- Abtastrate (Hz)
+- Bittiefe
+- Anzahl Kanäle
+
+---
+
+## Ankündigung LB2 – 16.12.2025
+
+**Erlaubt:**
+- Schultaschenrechner
+- 1 A4-Zusammenfassung
+
+---
+
+## Lernziele
+
+### Farbsysteme
+- RGB, CMYK
+- HEX-Darstellung von RGB und CMYK
+- YCrCb: Umrechnung von RGB zu Y (Luminanz)
+
+### Bildgrundlagen
+- Alphakanal
+- GIF-Format (Farbtabelle, Transparenzfarbe, Animation)
+- Rastergrafik vs. Vektorgrafik (Einsatzgebiete)
+- DPI und PPI (inkl. Berechnungen)
+
+### Video
+- Videonormen: 1280×720 und 1920×1080
+- Interlaced vs. progressiv
+- Berechnungen: Höhe × Breite × fps
+- Speicherbedarf von Bildern und Videos (unkomprimiert)
+
+### Codecs und Container
+- Unterschied zwischen Codec und Container
+- Beispiel: MP4 (Codec), QuickTime (Container)
+
+### Verlustbehaftete Komprimierung
+- Reduktion von Farben, Auflösung
+- Subsampling (inkl. Berechnung)
+- DCT bei JPG (qualitativ verstehen)
+- Blockartefakte durch 8×8-Blöcke
+
+### Komprimierungsarten
+- Intraframe-Komprimierung
+- Interframe-Komprimierung
+- GOP-Sequenz
+
+### Analog-Digital-Wandlung
+Grundprinzip des Samplings
+
+### Audio
+Verständnis von Schallwellen und Audiosampling
+
+---
+
+**Nicht prüfungsrelevant:**
+- Konkrete Applikationen (z. B. GIMP)
+- HTML
