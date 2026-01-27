@@ -1,0 +1,46 @@
+## Heute behandelt
+---
+
+### Einführung Kryptografie
+Grundlagen der Verschlüsselung von Daten zum Schutz vor unbefugtem Zugriff.
+
+**Rollenmodell: Alice, Bob und Mallory**
+- Alice: Senderin der Nachricht
+- Bob: Empfänger der Nachricht
+- Mallory: Angreiferin (möchte mitlesen oder manipulieren)
+
+---
+
+### CrypTool 1
+Installation und Nutzung zur Demonstration von Verschlüsselungsverfahren.
+
+---
+
+### Rotationschiffre (Caesar)
+Jeder Buchstabe wird um eine feste Anzahl Stellen im Alphabet verschoben.
+
+---
+
+### Vigenère-Chiffre
+Mehrere Rotationschiffren mit einem Schlüsselwort kombiniert → sicherer als Caesar.
+
+---
+
+### XOR-Stromchiffre
+Verknüpfung von Klartext und Schlüssel mit der XOR-Operation auf Bit-Ebene.
+
+---
+
+### AES
+Modernes, sehr sicheres Verschlüsselungsverfahren.  
+Details des Algorithmus sind **nicht prüfungsrelevant**.
+
+---
+
+## Zusammenfassung: Symmetrische Verschlüsselung
+
+- Sender und Empfänger nutzen **denselben Schlüssel**
+- Problem: **sicherer Schlüsseltausch**
+- Bei vielen Teilnehmern steigt die Anzahl benötigter Schlüssel stark an
+
+---
