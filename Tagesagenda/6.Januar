@@ -1,0 +1,103 @@
+# Heute behandelt
+
+## Asymmetrische Verschlüsselung
+
+Verfahren mit **zwei Schlüsseln**:
+- Öffentlicher Schlüssel (Public Key)
+- Privater Schlüssel (Private Key)
+
+---
+
+### Diffie-Hellman (Schlüsseltausch)
+Ermöglicht zwei Parteien, über einen unsicheren Kanal einen gemeinsamen geheimen Schlüssel zu erzeugen.
+
+---
+
+### RSA
+Asymmetrisches Verfahren:
+- Verschlüsseln mit Public Key
+- Entschlüsseln mit Private Key
+Grundlage für viele Sicherheitsprotokolle.
+
+---
+
+### Hybride Verfahren
+Kombination aus:
+- Asymmetrischer Verschlüsselung (für Schlüsseltausch)
+- Symmetrischer Verschlüsselung (für die eigentlichen Daten)
+
+---
+
+## Digitale Signatur
+
+Dient zur:
+- Sicherstellung der Identität des Absenders
+- Sicherstellung der Unverändertheit der Daten
+
+Ablauf:
+1. Hashwert der Nachricht bilden
+2. Hashwert mit privatem Schlüssel signieren
+
+---
+
+## Hashwerte
+
+Ein Hashwert ist ein eindeutiger Fingerabdruck von Daten.
+
+**Sicherheit von Hashfunktionen**
+- Kollisionen sollen praktisch unmöglich sein
+- Gleiche Eingabe → gleicher Hash
+- Kleine Änderung → komplett anderer Hash
+
+---
+
+## OpenPGP – Web of Trust vs. PKI / X.509 (S/MIME)
+
+### Web of Trust
+- Benutzer bestätigen sich gegenseitig die Identität
+- Dezentrales Vertrauensmodell
+
+### PKI / X.509
+- Zentrale Zertifizierungsstellen bestätigen Identitäten
+- Hierarchisches Vertrauensmodell
+
+---
+
+## PKI-Komponenten
+
+- **CA (Certificate Authority):** stellt Zertifikate aus
+- **RA (Registration Authority):** prüft Identität
+- **VA (Validation Authority):** überprüft Zertifikate
+
+---
+
+## Zertifizierungsstellen
+
+Unterschiedliche Anbieter mit unterschiedlichen Validierungsstufen.
+
+**Strenge der Validierung**
+- Domain Validation (DV)
+- Organization Validation (OV)
+- Extended Validation (EV)
+
+---
+
+## Wann Web of Trust, wann PKI?
+
+- Web of Trust: kleine, persönliche Netzwerke
+- PKI: Internet, Unternehmen, HTTPS, E-Mail-Signaturen
+
+---
+
+## Zertifikate bei HTTPS
+
+Demonstration mit Webseiten:
+- Browser prüft Zertifikat
+- Vertrauenskette bis zur Root-CA
+- Anzeige der Sicherheit in der Adressleiste
+
+
+
+
+
+
