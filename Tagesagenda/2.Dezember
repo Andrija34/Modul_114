@@ -1,0 +1,71 @@
+# Heute behandelt
+
+---
+
+## Einführung: Bilder codieren
+
+### DPI und PPI
+- **PPI (Pixels per Inch):** Pixeldichte eines digitalen Bildes
+- **DPI (Dots per Inch):** Druckauflösung eines Druckers
+Wichtig für die Bildqualität auf Bildschirm und Papier.
+
+---
+
+## Farbsysteme
+
+- **RGB** (Rot, Grün, Blau) → für Bildschirme
+- **CMYK** (Cyan, Magenta, Yellow, Key/Black) → für Druck
+- **YCbCr** → für Video- und Bildkompression (Helligkeit + Farbinformation getrennt)
+
+---
+
+## Farbbild in Schwarz-Weiss umrechnen
+Umwandlung eines RGB-Bildes in Graustufen durch Berechnung der Helligkeit der Pixel.
+
+---
+
+## Rastergrafik vs. Vektorgrafik
+
+**Raster-/Bitmapgrafik**
+- Besteht aus Pixeln
+- Qualitätsverlust beim Vergrössern
+
+**Vektorgrafik**
+- Besteht aus mathematischen Formen
+- Beliebig skalierbar ohne Qualitätsverlust
+
+---
+
+## Web-Bildformate
+
+- **JPG:** gute Kompression, verlustbehaftet, Fotos
+- **GIF:** wenige Farben, Animationen möglich
+- **PNG:** verlustfrei, Transparenz möglich
+- **WEBP:** moderne, effiziente Kompression
+- **SVG:** Vektorgrafik für Web
+- **TIF:** hohe Qualität, Archivierung
+
+---
+
+## Bilder maskieren
+
+**Alphakanal / Transparenzfarbe**  
+Ermöglicht transparente Bereiche in Bildern.
+
+---
+
+## Videoformate
+
+Beispiel: **HD 720p50**
+- 1280 × 720 Pixel
+- 50 Bilder pro Sekunde
+
+---
+
+## Video-Speicherbedarf (unkomprimiert) berechnen
+
+Speicherbedarf abhängig von:
+- Auflösung (Pixelanzahl)
+- Farbtiefe (Bits pro Pixel)
+- Bildrate (Frames pro Sekunde)
+- Dauer des Videos
