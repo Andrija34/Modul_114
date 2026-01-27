@@ -1,0 +1,48 @@
+# Tagesagenda
+
+## Codierung (alphanumerische Codes)
+
+**Unicode, UTF-8, UTF-16**  
+Unicode ist der weltweite Standard zur Darstellung aller Schriftzeichen.  
+UTF-8 und UTF-16 sind Speicherformate davon:
+- UTF-8: variabel, sehr verbreitet, speichereffizient für lateinische Zeichen
+- UTF-16: benötigt meist mehr Speicher, wird oft intern in Systemen verwendet
+
+## Barcode / QR-Code
+
+**Info und Aufgabe zu QR-Code**  
+QR-Codes speichern Daten (Text, Links, Nummern) als grafisches Muster aus schwarzen und weissen Feldern.  
+Scanner lesen dieses Muster und decodieren es zurück in Daten.
+
+---
+
+## Verlustlose Komprimierung
+
+Daten werden so komprimiert, dass sie **exakt wiederhergestellt** werden können.  
+Wichtig für Texte, Programme und wichtige Dateien (keine Qualitätsverluste).
+
+---
+
+## Morsecode
+
+**Funktionsweise**  
+Buchstaben werden durch kurze und lange Signale (Punkt / Strich) dargestellt.
+
+**Vorteile**
+- Sehr einfache Codierung
+- Übertragbar über Ton, Licht oder Funk
+
+**Nachteile**
+- Langsam
+- Nicht effizient für grosse Datenmengen
+
+---
+
+## Huffman-Code
+
+Ein Verfahren zur **verlustlosen Komprimierung**:
+- Häufige Zeichen erhalten kurze Codes
+- Seltene Zeichen erhalten längere Codes
+→ Spart Speicherplatz
+
+Eigene Erstellung eines Huffman-Codes als Übung zur Anwendung der Theorie.
